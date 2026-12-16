@@ -1,0 +1,1 @@
+Rodar aplicação no terminal - streamlit run app_basic.py
